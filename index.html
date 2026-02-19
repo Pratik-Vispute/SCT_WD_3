@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ultimate Quiz App</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href='https://cdn.boxicons.com/3.0.7/fonts/basic/boxicons.min.css' rel='stylesheet'>
+    <script src="https://kit.fontawesome.com/f206583efb.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+<button id="themeToggle" class="theme-toggle">🌙</button>
+
+
+
+<div class="app">
+
+    <div class="question-count">
+      <p>✦︎ Select Number of Questions ✦︎</p>
+      <div class="count-btns">
+        <button onclick="setCount(5)">5</button>
+        <button onclick="setCount(10)" class="active">10</button>
+        <button onclick="setCount(20)">20</button>
+      </div>
+    </div>
+
+
+  <!-- CATEGORY SCREEN -->
+  <div id="categoryScreen" class="screen">
+    <h2>Select Category 🎯</h2>
+    <button onclick="startQuiz(18)">💻 Computer Science</button>
+    <button onclick="startQuiz(19)">🧮 Mathematics</button>
+    <button onclick="startQuiz(22)">🌍 Geography</button>
+    <button onclick="startQuiz(9)">📚 General Knowledge</button>
+    <button onclick="startQuiz(11)">🎬 Movies</button>
+    <button onclick="startQuiz(21)">⚽ Sports</button>
+  </div>
+
+  <!-- QUIZ SCREEN -->
+  <div id="quizScreen" class="screen hidden">
+    <div class="top">
+      <div>⏱ <span id="time">15</span>s</div>
+      <div>⭐ <span id="score">0</span></div>
+    </div>
+
+    <div class="high-score">
+      🏆 High Score: <span id="highScore">0</span>
+    </div>
+
+    <div class="progress">
+      <div id="progressBar"></div>
+    </div>
+
+    <h3 id="question"></h3>
+    <div id="options" class="options"></div>
+
+    <button id="nextBtn" class="next-btn">Next ➡</button>
+  </div>
+
+  <!-- RESULT -->
+  <div id="resultScreen" class="screen hidden">
+    <h2>Quiz Completed 🎉</h2>
+    <p>Your Score: <span id="finalScore"></span></p>
+    <button onclick="location.reload()">Restart 🔄</button>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

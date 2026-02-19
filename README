@@ -1,0 +1,67 @@
+# Quiz App 🧠🎯
+
+A simple and interactive **Quiz Application** built using **HTML, CSS, and JavaScript**.
+This app allows users to answer multiple-choice questions and get instant feedback with a final score.
+
+---
+
+## 🚀 Features
+
+* 📋 Multiple choice questions
+* ⏱️ Real-time question navigation
+* ✅ Instant answer validation
+* 📊 Final score display
+* 📱 Fully responsive design
+* 🎨 Clean and user-friendly UI
+
+---
+
+## 🛠️ Technologies Used
+
+* **HTML** – Structure of the app
+* **CSS** – Styling and layout
+* **JavaScript** – Quiz logic & interactivity
+
+---
+
+## 📂 Project Structure
+
+```
+Quiz-App/
+│
+├── index.html
+├── style.css
+├── script.js
+└── README.md
+```
+
+---
+
+## ▶️ How to Run the Project
+
+1. Download or clone the repository
+2. Open `index.html` in any web browser
+3. Start answering the quiz questions 🎉
+
+## 📌 Learning Outcomes
+
+* DOM manipulation using JavaScript
+* Handling events and user input
+* Improving UI/UX skills
+* Working with real-world project logic
+
+---
+
+## 🙌 Acknowledgement
+
+This project was created as a part of learning and practice to improve **front-end development skills**.
+
+---
+
+## 📬 Contact
+
+If you have any suggestions or feedback, feel free to connect with me on LinkedIn 😊
+
+---
+
+⭐ If you like this project, don’t forget to give it a star!
